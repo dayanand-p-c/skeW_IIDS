@@ -39,7 +39,7 @@ export const Login = () => {
             <Activity size={20} strokeWidth={1.75} />
           </div>
           <h1 className="text-page-title text-text tracking-tight">Drug inventory system</h1>
-          <p className="text-xs text-text-muted mt-1">Project 2026MIN549 • Analytics & supply chain</p>
+          <p className="text-xs text-text-muted mt-1">Healthcare Inventory Analytics & Supply Chain Intelligence</p>
         </div>
 
         {error && (
