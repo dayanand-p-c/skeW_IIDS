@@ -54,7 +54,7 @@ export const Navbar = ({ onOpenMovementDrawer }) => {
         </div>
         <div>
           <span className="font-semibold text-sm tracking-tight text-text flex items-center gap-2">
-            DIS <span className="text-[11px] font-mono px-1.5 py-0.5 rounded-[4px] bg-brand-tint text-brand border border-brand/20 font-medium">2026MIN549</span>
+            DIS <span className="text-[11px] font-mono px-1.5 py-0.5 rounded-[4px] bg-brand-tint text-brand border border-brand/20 font-medium">v1.0</span>
           </span>
           <span className="text-[11px] text-text-muted block">Drug inventory & supply chain tracking</span>
         </div>
