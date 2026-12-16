@@ -67,7 +67,7 @@ Stock movements trigger risk evaluation; scheduled scans also run every 15 minut
 The repository includes backend and frontend Dockerfiles, a [Compose configuration](docker-compose.yml) and an environment template. The supplied Compose file references prebuilt team images.
 
 1. Install Docker and Docker Compose.
-2. Copy `.env.example` to `.env`; configure local-only credentials and a fresh JWT secret. Never reuse the example secrets.
+2. Copy `.env.example` to `.env`; configure local-only credentials and set a fresh JWT secret (for example, generate one with `openssl rand -hex 32`). Compose requires `JWT_SECRET` to be set. Never reuse the example secrets.
 3. Run `docker compose up -d`.
 4. Open the frontend at `http://localhost`; the backend is exposed on port 8080 by default.
 5. Stop with `docker compose down`.
