@@ -3,3 +3,8 @@ node_modules/
 
 # Backend config (may contain secrets)
 backend/**/application.yml
+
+# Generated build output
+backend/target/
+frontend/dist/
+.env
